@@ -6,7 +6,6 @@ test5.py
 TestModels
 image_generate.py
 myenv
-.env
 groq_image_prompt_chat_api.postman_collection.json
 # Ignore Python cache files
 utiles\__pycache__
@@ -16,3 +15,5 @@ instance
 migrations
 image_generation.sql
 Groq Image Prompt & Chat API.postman_collection.json
+config.bat
+node_modules
